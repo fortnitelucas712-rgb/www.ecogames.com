@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoGames</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #0f9d58, #34a853);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    h1 {
+      font-size: 3rem;
+    }
+    p {
+      font-size: 1.2rem;
+    }
+    .btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: white;
+      color: #34a853;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #e6e6e6;
+    }
+  </style>
+</head>
+<body>
+  <h1>🌱 Bem-vindo ao EcoGames!</h1>
+  <p>Seu site está no ar com domínio grátis no Vercel 🚀</p>
+  <button class="btn" onclick="alert('Você clicou no botão!')">Clique aqui</button>
+</body>
+</html>
